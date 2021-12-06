@@ -1,6 +1,6 @@
 Welcome to the android-common-ktx wiki!
 
-### List of extensions:
+### List of extensions
 
 - Activity Extensions
 - Context Extensions
@@ -12,9 +12,9 @@ Welcome to the android-common-ktx wiki!
 - Date Extensions
 - TypedArray Extensions
 
-### How to contribute:
+### How to contribute
 
-- Open new issue with kind of issue you want to report: Bug, Feature, Chore
+- Open a new issue with kind of issue you want to report: Bug, Feature, Chore
 - Open branch with Nimble [ branch convention](https://nimblehq.co/compass/development/version-control/branch-management/)
 - Commit changes to follow Nimble [ commit convention](https://nimblehq.co/compass/development/version-control/committing-code/)
 
@@ -23,7 +23,7 @@ Ex: You want to add the updates following created issue with id `1`
 - Branch: `feature/1-add-new-extension`
 - Commit: `[#1] Add new extension`
 
-### Release projects:
+### Release projects
 
 Following our [release convention](https://nimblehq.co/compass/development/version-control/release-management/) about versioning, release branch, ... to process for publishing new version with release tag: =
 
